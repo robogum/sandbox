@@ -9,3 +9,7 @@ workstationに、RS-232Cで、パソコンをつないで、viでプログラム
 viで、編集して、makeでビルドして、実行。この繰り返しですね。
 
 読んでいた雑誌：UNIX MAGAZINE, C MAGAZINE
+
+---
+
+パソコンのC言語
