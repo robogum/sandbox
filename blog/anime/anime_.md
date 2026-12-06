@@ -1,4 +1,4 @@
-# アニメ
+# アニメ・ドラマなど
 
 ## 今後見る予定(見てる途中)
 
@@ -18,6 +18,8 @@
 
 |No| タイトル |
 |---|---|
+|14|[人狼ゲーム]()|
+|13|[トモダチゲーム]()|
 |12| [氷菓](https://robogum.blogspot.com/2026/11/blog-post.html)|
 |11| [PSYCHO-PAS](https://robogum.blogspot.com/2026/11/psycho-pass.html) |
 |10| [だがしかし](https://robogum.blogspot.com/2026/11/blog-post_23.html) |
