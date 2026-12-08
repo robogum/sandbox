@@ -1,6 +1,6 @@
 # 十角館の殺人
 
-[アニメ・ドラマなど](https://robogum.blogspot.com/2026/07/blog-post_912.html)
+[視聴アニメ・ドラマの一覧](https://robogum.blogspot.com/2026/07/blog-post_912.html)
 
 2026.12.08
 
