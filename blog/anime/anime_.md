@@ -18,8 +18,9 @@
 
 |No| タイトル |
 |---|---|
-|14|[人狼ゲーム]()|
-|13|[トモダチゲーム]()|
+|15| [十角館の殺人](https://robogum.blogspot.com/2026/12/blog-post_982.html)|
+|14| [人狼ゲーム](https://robogum.blogspot.com/2026/12/blog-post_08.html)|
+|13| [トモダチゲーム](https://robogum.blogspot.com/2026/12/blog-post.html)|
 |12| [氷菓](https://robogum.blogspot.com/2026/11/blog-post.html)|
 |11| [PSYCHO-PAS](https://robogum.blogspot.com/2026/11/psycho-pass.html) |
 |10| [だがしかし](https://robogum.blogspot.com/2026/11/blog-post_23.html) |
