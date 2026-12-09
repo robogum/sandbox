@@ -1,7 +1,5 @@
 # アニメ・ドラマなど
 
-推しの子ーードラマ
-
 ## 視聴アニメ・ドラマの一覧
 
 |No| タイトル |更新日|
@@ -20,7 +18,7 @@
 |04| [GUNSLINGER GIRL](ttps://robogum.blogspot.com/2026/07/gunslinger-girl.html) | ----.--.-- |
 |03| [リコリス & リコイル](https://robogum.blogspot.com/2026/07/blog-post_959.html) | ----.--.-- |
 |02| [賭ケグルイ](https://robogum.blogspot.com/2026/07/blog-post_992.html) | ----.--.-- |
-|01| [推しの子](https://robogum.blogspot.com/2026/07/blog-post_28.html) | ----.--.-- |
+|01| [推しの子](https://robogum.blogspot.com/2026/07/blog-post_28.html) | 2026.12.10 |
 
 ## 今後見る予定(見てる途中)
 
